@@ -1,0 +1,4 @@
+numpy
+PyQt5
+# optional: compressed DICOM (JPEG, JPEG 2000, RLE) support
+# pydicom

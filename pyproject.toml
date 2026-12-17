@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dicom-viewer"
+version = "0.1.0"
+description = "Plain keyboard-driven DICOM viewer: scroll through a folder of scans, series by series."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy", "PyQt5"]
+
+[project.optional-dependencies]
+pydicom = ["pydicom"]
+
+[project.scripts]
+dicom-viewer = "dicom_viewer:main"
+
+[tool.setuptools]
+py-modules = ["dicom_viewer"]
